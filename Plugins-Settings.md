@@ -2,14 +2,14 @@
 ElainaV3 is a theme that containing plugins, which means it may conflict with the same plugins.
 ***
 Here's the list of plugins inside ElainaV3:
-* [Old League Loader plugins](https://github.com/Elaina69/Elaina-V3/wiki/Themes-Settings/#old-league-loader-plugins)
-* [Loot Helper]()
-* [Auto Accept]()
-* [Aram mode]()
-* [Buy all Champions]()
-* [Auto find Queue]()
-* [Name Spoofer]()
-* [Debug mode]()
+* [Old League Loader plugins](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/#old-league-loader-plugins)
+* [Loot Helper](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/#loot-helper)
+* [Auto Accept](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
+* [Aram mode](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
+* [Buy all Champions](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
+* [Auto find Queue](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
+* [Name Spoofer](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
+* [Debug mode](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
 
 
 ***
