@@ -33,8 +33,33 @@ There're 4 options:
 This plugins made by []() (Thanks for let me using it !)
 
 Even though Multi-Disenchant already release, it still suck because of the multi-disenchant limit
+
 With this plugin, you can disenchant all stuff you want (except skin)
+
 There're 3 button:
-* Refresh plugins count
-* Open Chest options
-* Disenchant Champions options
+* **_Refresh plugins count_**
+* _**Open Chest options**_
+* _**Disenchant Champions options**_
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/688f81aa-524c-4ed7-b979-60d79f20c859)
+
+
+***
+## Auto Accept
+
+This plugins made by []() (Thanks for let me using it !)
+
+Are you tired of forgetting to press the accept button ?
+
+Not anymore.
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/b8715369-743d-43dc-b264-58d7561b0523)
+
+***
+## Aram mode
+
+Like its name, this will force you to play only aram game
+
+(Your friend still can invite you to other gamemode)
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/8a6269cb-12aa-4c63-bbe7-a1732640b979)
