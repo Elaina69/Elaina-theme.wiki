@@ -8,6 +8,7 @@ Here's the list of plugins inside ElainaV3:
 * [Aram mode](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
 * [Buy all Champions](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
 * [Auto find Queue](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
+* [Custom profile (for profile hover card)](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
 * [Name Spoofer](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
 * [Debug mode](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/)
 
@@ -64,13 +65,31 @@ Like its name, this will force you to play only aram game
 
 ![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/8a6269cb-12aa-4c63-bbe7-a1732640b979)
 
-***1
+***
 ## Buy all Champions
-
-If you have a lot blue essence and champions you doesn't buy yet
-
-this plugins will help you buy all champions in single click
+This plugins will help you buy all champions in single click
 
 1. Select Champions's price you want to buy
 
-2. Open shop and click buy all
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/61268a6b-e980-425d-9469-90cbfc945fb4)
+
+2. Open shop and click buy champs
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/02e4ec59-769f-4292-b82a-d963ad5c0457)
+
+***
+## Auto find queue
+This plugins will help you auto re-queue after game
+
+* __**Queue Creation delay**__: in Milisecond
+* __**Match Finding delay**__: in Milisecond
+* __**Game modes**__: choose the game you want to find
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/55abdb35-2dae-42cd-bbeb-915648958ef9)
+
+This's how plugin work:
+
+![Untitled3_20231011192719 (Custom)](https://github.com/Elaina69/Elaina-V3/assets/94338907/69d9e202-5248-4549-b534-8a53d6bd151c)
+
+***
+## Custom profile (for profile hover card)
