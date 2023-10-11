@@ -63,3 +63,14 @@ Like its name, this will force you to play only aram game
 (Your friend still can invite you to other gamemode)
 
 ![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/8a6269cb-12aa-4c63-bbe7-a1732640b979)
+
+***1
+## Buy all Champions
+
+If you have a lot blue essence and champions you doesn't buy yet
+
+this plugins will help you buy all champions in single click
+
+1. Select Champions's price you want to buy
+
+2. Open shop and click buy all
