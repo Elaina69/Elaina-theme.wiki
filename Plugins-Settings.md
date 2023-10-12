@@ -1,5 +1,10 @@
 ## Getting started
 ElainaV3 is a theme that containing plugins, which means it may conflict with the same plugins.
+
+You can found plugins settings from client settings
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/b99655ad-ba9d-4905-ba18-2026f5776827)
+
 ***
 Here's the list of plugins inside ElainaV3:
 * [Old League Loader plugins](https://github.com/Elaina69/Elaina-V3/wiki/Plugins-Settings/#old-league-loader-plugins)
@@ -81,9 +86,9 @@ This plugins will help you buy all champions in single click
 ## Auto find queue
 This plugins will help you auto re-queue after game
 
-* __**Queue Creation delay**__: in Milisecond
-* __**Match Finding delay**__: in Milisecond
-* __**Game modes**__: choose the game you want to find
+* _**Queue Creation delay**_: in Milisecond
+* _**Match Finding delay**_: in Milisecond
+* _**Game modes**_: choose the game you want to find
 
 ![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/55abdb35-2dae-42cd-bbeb-915648958ef9)
 
@@ -93,3 +98,26 @@ This's how plugin work:
 
 ***
 ## Custom profile (for profile hover card)
+
+### Custom mastery score
+
+You can change your mastery score to whatever you want (number only)
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/02386af3-0bce-43d3-824a-7c4f7af735ed)
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/41f52605-f3ac-45ea-b87b-8b87dd509772)
+
+Your friend can see this score whenever they hover your icon
+
+It also change mastery score on your **_profile tab_** and _**champions tab**_, but only you can see it
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/c2a6c98e-587c-46b1-9cf1-5d426310d70b)
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/e17e902d-7b15-4da5-b033-7fb31651f4e2)
+
+### Custom rank
+
+Change your profile hover card rank, support illegal rank too
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/bbb8cfab-7353-4086-9388-709f658c7b6e)
+
+![image](https://github.com/Elaina69/Elaina-V3/assets/94338907/b429c854-a4d8-4258-8c52-7207c8bd3a32)
