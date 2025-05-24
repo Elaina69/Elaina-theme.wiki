@@ -1,5 +1,5 @@
-# Elaina-V3
-Welcome to the wiki of ElainaV3 theme.
+# Elaina-Theme
+Welcome to the wiki of Elaina theme.
 
 You will learn how to install, settings and using theme here.
 
