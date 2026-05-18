@@ -5,7 +5,7 @@ Welcome to the **Elaina Theme** wiki — your guide to customizing and using the
 ## Quick Links
 
 - [**Plugins**](Plugins) — All available plugins and how to use them (15 plugins)
-- [**Settings Reference**](Settings-Reference) — Complete list of all settings (129+ options)
+- [**Settings Reference**](Settings-Reference) — Complete list of all settings (140+ options)
 - [**Theme Customization**](Theme-Customization) — Wallpapers, fonts, banners, icons
 - [**FAQ & Troubleshooting**](FAQ) — Common questions and solutions
 

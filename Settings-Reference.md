@@ -48,7 +48,7 @@ Background wallpapers, slideshows, and audio playback settings.
 | `wallpaper-slideshow` | `false` | boolean | Automatically cycle through wallpapers at a set interval. |
 | `wallpaper-change-slide-time` | `10000` | number | Time between wallpaper changes in slideshow mode (milliseconds). |
 | `turnoff-audio-ingame` | `true` | boolean | Automatically mute theme audio when in a game. |
-| `Disable-Theme-Audio` | `false` | boolean | Completely disable background audio. |
+| `disable-theme-audio` | `false` | boolean | Completely disable background audio. |
 
 ## Visual Customization
 
@@ -60,7 +60,7 @@ Fonts, colors, UI transparency, and visual toggles.
 | `custom-navbar-css` | `true` | boolean | Apply custom CSS to the navigation bar. |
 | `navbar-content` | _[0 items]_ | array | Custom content items for the navigation bar. |
 | `manual-font-name` | `"Ex: Font.ttf"` | string | Manually specify a font filename to add. |
-| `hide-homepage-navbar` | `false` | boolean | Hide the navigation bar on the home page. |
+| `hide-homepage-navbar` | `true` | boolean | Hide the navigation bar on the home page. |
 | `old-prev/next-button` | `false` | boolean | Use the old-style previous/next wallpaper buttons. |
 | `enable-hide-top-navbar-friendlist-button` | `true` | boolean | Show the button that hides/shows the top navbar friend list. |
 | `sidebar-transparent` | `false` | boolean | Make the sidebar transparent. |
@@ -113,13 +113,13 @@ Configuration for each Elaina Theme plugin.
 
 | Setting | Default | Type | Description |
 |---------|---------|------|-------------|
-| `Custom_RP` | `false` | boolean | Display a custom RP (Riot Points) amount. |
+| `custom-rp` | `false` | boolean | Display a custom RP (Riot Points) amount. |
 | `RP-data` | `"-69"` | string | The custom RP number to display. |
-| `Custom_BE` | `false` | boolean | Display a custom BE (Blue Essence) amount. |
+| `custom-be` | `false` | boolean | Display a custom BE (Blue Essence) amount. |
 | `BE` | `"-69"` | string | The custom BE number to display. |
 | `custom-summoner-lv` | `true` | boolean | Display a custom summoner level. |
 | `custom-summoner-lv-number` | `"∞"` | string | The custom summoner level to display. |
-| `Custom-Rank-Name` | `true` | boolean | Display a custom rank name on your profile. |
+| `custom-rank-name` | `true` | boolean | Display a custom rank name on your profile. |
 | `Rank-line1` | `"Apprentice"` | string | First line of the custom rank name. |
 | `Rank-line2` | `"Witch"` | string | Second line of the custom rank name. |
 | `Old-League-Loader-Settings` | `true` | boolean | Show old-style League Loader settings layout. |
@@ -128,7 +128,6 @@ Configuration for each Elaina Theme plugin.
 | `auto_accept_button` | `true` | boolean | Show the auto-accept toggle button in the lobby. |
 | `dodge-button` | `true` | boolean | Show a dodge button in champion select to leave the queue. |
 | `Enable-Invite-Fr` | `true` | boolean | Show the 'Invite All Friends' button in lobby. |
-| `aram-only` | `false` | boolean | Restrict auto-queue to ARAM mode only. |
 | `Auto-Find-Queue` | `false` | boolean | Automatically search for a new game queue. |
 | `Gamemode` | `450` | number | Game mode queue ID for auto-queue (e.g., 450 = ARAM). |
 | `Create-Delay` | `15000` | number | Delay before creating a new lobby in auto-queue (milliseconds). |
@@ -152,6 +151,7 @@ Configuration for each Elaina Theme plugin.
 | `Dev-mode` | `false` | boolean | Enable developer mode features. |
 | `Active-dev-button` | `0` | number | Click counter for developer mode activation (internal). |
 | `Dev-button` | `false` | boolean | Whether the developer mode button is visible. |
+| `aram-only` | `false` | boolean | Restrict auto-queue to ARAM mode only. |
 
 ## TFT Settings
 
@@ -186,6 +186,22 @@ Settings no longer in active use.
 | `hide-esport` | `true` | boolean | (Deprecated) Hide esports section. |
 | `Receive-Update` | `true` | boolean | (Deprecated) Receive update notifications. |
 | `April fool` joke` | `false` | boolean | (Deprecated) April Fools joke feature. |
+
+## Other Settings
+
+| Setting | Default | Type | Description |
+|---------|---------|------|-------------|
+| `disable-theme-wallpaper` | `false` | boolean | Disable theme's wallpaper |
+| `window-effect-name` | `"transparent"` | string | Effect |
+| `window-effect-color-base` | `"#ffffff"` | string | _TODO_ |
+| `window-effect-alpha` | `"00"` | string | _TODO_ |
+| `window-effect-color` | `"#ffffff00"` | string | Effect color |
+| `window-effect-material` | `"none"` | string | Material |
+| `hide-summoner-rift-5v5` | `false` | boolean | Hide Summoner Rift 5v5 |
+| `hide-aram` | `false` | boolean | Hide ARAM |
+| `hide-arena` | `false` | boolean | Hide Arena |
+| `hide-custom-game-section` | `false` | boolean | Hide custom game section |
+| `hide-tft` | `false` | boolean | Hide TFT |
 
 ---
 

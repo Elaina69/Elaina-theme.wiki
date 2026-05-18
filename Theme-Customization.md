@@ -22,7 +22,7 @@ Custom background audio for the client.
 - **Volume**: `audio-volume` (default: `0.15`)
 - **Loop**: `audio-loop` (default: `false`)
 - **Mute in-game**: `turnoff-audio-ingame` (default: `true`)
-- **Disable entirely**: `Disable-Theme-Audio` (default: `false`)
+- **Disable entirely**: `disable-theme-audio` (default: `false`)
 
 ## Fonts
 
