@@ -234,5 +234,3 @@ Debug and developer-only controls. Keep these disabled unless you are debugging 
 
 ---
 
-> This page is generated from `docs/wiki-content.json`, `docs/settings-meta.json`, and `src/src/config/datastoreDefault.js`.
-> Edit those files to update the wiki content.

@@ -56,5 +56,3 @@ Backup/Restore lets you export settings to a local JSON file, restore from a JSO
 
 ---
 
-> This page is generated from `docs/wiki-content.json`, `docs/settings-meta.json`, and `src/src/config/datastoreDefault.js`.
-> Edit those files to update the wiki content.

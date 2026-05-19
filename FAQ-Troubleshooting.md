@@ -57,5 +57,3 @@ Common problems and the quickest checks for each one.
 
 ---
 
-> This page is generated from `docs/wiki-content.json`, `docs/settings-meta.json`, and `src/src/config/datastoreDefault.js`.
-> Edit those files to update the wiki content.
