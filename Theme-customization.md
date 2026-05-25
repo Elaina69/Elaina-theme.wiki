@@ -27,6 +27,7 @@ Custom assets must be placed in the correct folder. Pengu Loader 1.2.0+ can scan
 2. Keep the League Client open or restart it.
 3. The theme scans the asset folders and updates the matching list automatically.
 4. Use the wallpaper/audio controls on the homepage, or choose font/banner from Theme Settings.
+5. Custom Font supports either a local file from `assets/fonts` or a Google Fonts CSS link. Google Fonts links must use `https://fonts.googleapis.com/css` or `https://fonts.googleapis.com/css2`.
 
 ### Asset rules
 
@@ -46,7 +47,7 @@ Base theme behavior and language.
 | Setting key | UI label | Default | Type | Function |
 |-------------|----------|---------|------|----------|
 | `Elaina-Plugins` | Elaina-Plugins | `true` | boolean | Master toggle to enable or disable all Elaina Theme plugins. |
-| `Theme-language` | Theme-language | `"client"` | string | Theme UI language. Use client to follow the League Client language. |
+| `Theme-language` | Theme language | `"client"` | string | Theme UI language. Use client to follow the League Client language. |
 | `prevent-manual-update` | Don't receive notifications about future manual updates | `false` | boolean | Prevent manual theme update prompts. |
 | `holiday-message` | Message notification for holidays | `true` | boolean | Show special messages on holidays. |
 | `Merry-Christmas` | Merry-Christmas | `true` | boolean | Enable Christmas holiday special effects. |
@@ -86,9 +87,9 @@ Enable or disable bundled/custom asset replacement.
 | Setting key | UI label | Default | Type | Function |
 |-------------|----------|---------|------|----------|
 | `sync-user-icons` | Sync users' custom icons (Only Elaina theme users can see) | `true` | boolean | Sync custom user icons across sessions. |
-| `Custom-Icon` | Custom-Icon | `true` | boolean | Use custom summoner icon. |
+| `Custom-Icon` | Custom icon | `true` | boolean | Use custom summoner icon. |
 | `Custom-Loading-Icon` | Loading | `true` | boolean | Use custom loading screen icon. |
-| `Custom-Avatar` | Custom-Avatar | `true` | boolean | Use a custom avatar image. |
+| `Custom-Avatar` | Avatar | `true` | boolean | Use a custom avatar image. |
 | `Custom-Border` | Border | `true` | boolean | Use custom profile border. |
 | `Custom-Regalia-Banner` | Regalia Banner | `true` | boolean | Use custom regalia banner on your profile. |
 | `CurrentBanner` | CurrentBanner | `"faker_2.png"` | string | The currently selected banner filename. |
@@ -103,7 +104,7 @@ Enable or disable bundled/custom asset replacement.
 | `Custom-Trophy` | Trophy | `true` | boolean | Use a custom trophy icon. |
 | `Custom-Gamemode-Icon` | Custom gamemode icon | `true` | boolean | Use custom game mode icons. |
 | `Custom-Ticker` | Ticker icon | `true` | boolean | Use a custom ticker/notification icon. |
-| `Custom-Cursor` | Custom-Cursor | `false` | boolean | Use a custom mouse cursor in the client. |
+| `Custom-Cursor` | Custom cursor | `false` | boolean | Use a custom mouse cursor in the client. |
 | `Runes-BG` | Runes-BG | `true` | boolean | Use custom rune page backgrounds. |
 | `custom-champs-image` | Custom champions image | `false` | boolean | Use custom champion images. |
 | `animate-loading` | Using gif image for loading logo | `false` | boolean | Enable animated loading screen. |
@@ -132,16 +133,19 @@ Local visual changes for the player's profile and identity text.
 
 | Setting key | UI label | Default | Type | Function |
 |-------------|----------|---------|------|----------|
-| `custom-rp` | Custom RP | `false` | boolean | Display a custom RP (Riot Points) amount. |
+| `custom-rp` | custom-rp | `false` | boolean | Display a custom RP (Riot Points) amount. |
 | `RP-data` | RP-data | `"-69"` | string | The custom RP number to display. |
-| `custom-be` | Custom BE | `false` | boolean | Display a custom BE (Blue Essence) amount. |
+| `custom-be` | custom-be | `false` | boolean | Display a custom BE (Blue Essence) amount. |
 | `BE` | Blue essence | `"-69"` | string | The custom BE number to display. |
-| `custom-summoner-lv` | Custom summoner level | `true` | boolean | Display a custom summoner level. |
+| `custom-summoner-lv` | custom-summoner-lv | `true` | boolean | Display a custom summoner level. |
 | `custom-summoner-lv-number` | custom-summoner-lv-number | `"∞"` | string | The custom summoner level to display. |
-| `custom-rank-name` | Custom rank name | `true` | boolean | Display a custom rank name on your profile. |
+| `custom-rank-name` | custom-rank-name | `true` | boolean | Display a custom rank name on your profile. |
 | `Rank-line1` | Rank-line1 | `"Apprentice"` | string | First line of the custom rank name. |
 | `Rank-line2` | Rank-line2 | `"Witch"` | string | Second line of the custom rank name. |
-| `Custom-Font` | Custom-Font | `true` | boolean | Enable custom font for the client UI. |
+| `Custom-Font` | Custom font | `true` | boolean | Enable custom font for the client UI. |
+| `Custom-Font-Local` | Local font file | `true` | boolean | Use a font file from the local theme assets/fonts folder. |
+| `Custom-Font-Google` | Google Font | `false` | boolean | Use a Google Font CSS URL instead of a local font file. |
+| `Google-Font-Url` | Google Font URL | `"https://fonts.googleapis.com/css2?family=Roboto&display=swap"` | string | Google Fonts CSS URL. Only https://fonts.googleapis.com/css and /css2 links are accepted. |
 | `CurrentFont` | CurrentFont | `"elaina-herculanum_roman.ttf"` | string | The currently selected font filename. |
 | `manual-font-name` | manual-font-name | `"Ex: Font.ttf"` | string | Manually specify a font filename to add. |
 | `Font-list` | Font-list | _4 items_ | array | List of available font filenames. |
@@ -193,7 +197,7 @@ Automatic lobby creation and match search behavior.
 
 | Setting key | UI label | Default | Type | Function |
 |-------------|----------|---------|------|----------|
-| `Auto-Find-Queue` | Auto-Find-Queue | `false` | boolean | Automatically search for a new game queue. |
+| `Auto-Find-Queue` | Auto find queue | `false` | boolean | Automatically search for a new game queue. |
 | `Gamemode` | Game modes | `450` | number | Game mode queue ID for auto-queue (e.g., 450 = ARAM). |
 | `Create-Delay` | Queue creation delay | `15000` | number | Delay before creating a new lobby in auto-queue (milliseconds). |
 | `Find-Delay` | Match finding delay ( Miliseconds ) | `10000` | number | Delay before searching for a match in auto-queue (milliseconds). |
@@ -215,10 +219,10 @@ Local profile hover card, rank, challenge, status, and name display changes.
 | `Custom-challenge-crystal` | Custom challenge crystal | `true` | boolean | Display a custom challenge crystal level. |
 | `Challenge-Points` | Challenge-Points | `6969` | number | Custom challenge point total to display. |
 | `challengeCrystalLevel` | challengeCrystalLevel | `9` | number | Custom challenge crystal level (0-9). |
-| `Custom-Status` | Custom-Status | `false` | boolean | Set a custom status message. |
+| `Custom-Status` | Custom status | `false` | boolean | Set a custom status message. |
 | `Custom-Status-Local` | (Experiment) Local custom status | `false` | boolean | Display custom status locally only (others won't see it). |
 | `status-delay` | Delay time ( Miliseconds ) | `10000` | number | Delay before applying custom status (milliseconds). |
-| `Name-Spoofer` | Name-Spoofer | `false` | boolean | Display a custom summoner name (local only). |
+| `Name-Spoofer` | Name spoofer | `false` | boolean | Display a custom summoner name (local only). |
 | `Spoof-name` | Spoof-name | `"Elaina Da Catto"` | string | The custom summoner name to display. |
 
 ### Developer tools

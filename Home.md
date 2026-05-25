@@ -27,8 +27,8 @@ Elaina Theme is a Pengu Loader theme for the League Client. It changes the clien
 
 ## Generated reference
 
-- Settings loaded from `datastoreDefault.js`: 142
-- Visible documented settings: 142
+- Settings loaded from `datastoreDefault.js`: 145
+- Visible documented settings: 145
 - Main settings tabs in client: Theme Settings, Plugins Settings, Backup & Restore, About Us
 
 ---
